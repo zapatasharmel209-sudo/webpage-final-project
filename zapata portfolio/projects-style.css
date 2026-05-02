@@ -1,0 +1,32 @@
+/* ===== PROJECTS PAGE ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: #1361c7;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+
+ body{
+      font-family: Arial;
+      text-align: center;
+      background: lightblue;
+    }
+
+    .box{
+      background: white;
+      width: 250px;
+      margin: 50px auto;
+      padding: 20px;
+    }

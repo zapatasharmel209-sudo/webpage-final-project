@@ -1,0 +1,112 @@
+/* ===== CONTACT PAGE ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: #1361c7;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+.contact-section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.contact-section h1 {
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* CONTAINER */
+.contact-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* FORM */
+.contact-form {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background: #334155;
+    color: white;
+}
+
+/* BUTTON */
+.contact-form button {
+    padding: 10px;
+    border: none;
+    background: #38bdf8;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* INFO */
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* BOX */
+.info-box {
+    background: #1e293b;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* ICON */
+.info-box i {
+    color: #38bdf8;
+}
+.info-box p {
+    color: aliceblue;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .contact-section {
+        padding: 40px 20px;
+    }
+}
+.chat-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #22c55e;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.chat-btn:hover {
+    background: #16a34a;
+}

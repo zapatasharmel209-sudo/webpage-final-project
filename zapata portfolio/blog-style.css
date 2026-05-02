@@ -1,0 +1,97 @@
+/* ===== BLOG PAGE ===== */
+nav ul {
+    display: flex;
+    list-style: none;
+    text-align: center;
+}
+
+nav ul li {
+    margin-left: 15px;
+}
+
+nav ul li a {
+    color: #1e5daf;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+.blog-section {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.blog-section h1 {
+    color: #38bdf8;
+    margin-bottom: 40px;
+}
+
+/* GRID */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap: 25px;
+}
+
+/* CARD */
+.blog-card {
+    background: #1e293b;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+/* IMAGE */
+.blog-card img {
+    width: 100%;
+    display: block;
+}
+
+/* CONTENT */
+.blog-content {
+    padding: 20px;
+    text-align: left;
+}
+
+/* DATE */
+.date {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+/* TITLE */
+.blog-content h2 {
+    margin: 10px 0;
+    color: #38bdf8;
+}
+
+/* TEXT */
+.blog-content p {
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    color: aliceblue;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #38bdf8;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* HOVER */
+.blog-card:hover {
+    transform: translateY(-8px);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .blog-section {
+        padding: 40px 20px;
+    }
+}
